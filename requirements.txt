@@ -1,0 +1,21 @@
+# Web3Shield AI Dependencies
+# Agent Framework
+hermes-agent>=1.0.0
+
+# Blockchain
+web3>=6.0.0
+eth-account>=0.10.0
+requests>=2.31.0
+
+# Database
+asyncpg>=0.29.0
+redis>=5.0.0
+
+# API
+fastapi>=0.109.0
+uvicorn>=0.27.0
+pydantic>=2.5.0
+
+# Utils
+python-dotenv>=1.0.0
+structlog>=23.2.0
